@@ -1,0 +1,1 @@
+[Uninstalling the offline editor](https://github.com/SharpScratchMod/sharp-offline-downloads/wiki/Uninstalling)
